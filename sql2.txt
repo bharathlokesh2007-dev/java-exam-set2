@@ -1,0 +1,13 @@
+CREATE TABLE employees2 (
+    employee_id INT,
+    employee_name VARCHAR(100),
+    designation VARCHAR(50),
+    department VARCHAR(50),
+    salary DOUBLE
+);
+INSERT INTO employees2
+VALUES (101, 'Bharath', 'Developer', 'CSE', 35000);
+SELECT * FROM employees2
+WHERE salary > 30000;
+DELETE FROM employees
+WHERE employee_id = 105;
